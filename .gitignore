@@ -1,0 +1,46 @@
+# Signing keys & secrets (NEVER commit)
+*.keystore
+*.jks
+*.key
+*.pem
+*.p12
+*.env
+.env.*
+secrets/
+credentials/
+
+# Unreal Engine 5 generated/cached files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+
+# Local build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.apk
+*.aab
+
+# Non-redistributable / third-party raw assets
+ThirdPartyRaw/
+RawAssets/
+*.fbx.orig
+*.blend1
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
