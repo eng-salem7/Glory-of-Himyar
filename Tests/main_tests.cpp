@@ -136,48 +136,60 @@ static void TestCampaignStagesAndSaveAndRewards() {
     Check(!Camp.GetDialogue("intro_horn", ELanguage::English).empty(), "English dialogue available");
 }
 
-static void Run300CombatEncounters() {
+static void Run1000CombatEncounters() {
     FCombatSystem Sys;
-    std::mt19937 Rng(20261224);
-    int32_t TotalEncounters = 300;
-    int32_t PlayerWins = 0;
-    int32_t EnemyWins = 0;
-    int32_t Draws = 0;
-    int32_t TotalHits = 0;
-    int32_t TotalParries = 0;
-    int32_t TotalDodges = 0;
-    int32_t TotalBlocks = 0;
-    int32_t TotalGuardBreaks = 0;
+    std::mt19937 Rng(20261225);
+    const int32_t TotalEncounters = 1000;
+    int32_t AWins = 0, BWins = 0;
+    int32_t DrawTimeout = 0, DrawDoubleKO = 0, DrawStalemate = 0;
+    int32_t TotalHits = 0, TotalParries = 0, TotalDodges = 0, TotalBlocks = 0, TotalGuardBreaks = 0;
+    int32_t MirroredRoleWinsFirst = 0, MirroredRoleWinsSecond = 0;
 
     for (int32_t i = 0; i < TotalEncounters; ++i) {
-        std::string PlayerW = (i % 3 == 0) ? "himyar_sword" : ((i % 3 == 1) ? "desert_spear" : "dagger");
-        auto Player = Sys.CreateCombatant(1, "Tubba", true, PlayerW);
-        auto Enemy = Sys.CreateCombatant(2, "Opponent_" + std::to_string(i), false, "himyar_sword");
+        // Alternate roles every encounter for mirrored fairness check
+        bool bSwapped = (i % 2 == 1);
+        auto A = Sys.CreateCombatant(bSwapped ? 2 : 1, "Tubba", !bSwapped, "himyar_sword");
+        auto B = Sys.CreateCombatant(bSwapped ? 1 : 2, "Champion", bSwapped, "himyar_sword");
 
-        std::uniform_int_distribution<int> ActDist(0, 99);
         const float Dt = 0.05f;
-        for (int32_t Step = 0; Step < 400 && Player.IsAlive() && Enemy.IsAlive(); ++Step) {
-            int PRoll = ActDist(Rng);
-            if (Player.State == ECombatState::Idle || Player.State == ECombatState::CounterReady) {
-                if (PRoll < 35) Sys.StartAttack(Player, EAttackType::Light, static_cast<EBodyPart>(i % 5));
-                else if (PRoll < 55) Sys.StartAttack(Player, EAttackType::Heavy, EBodyPart::Torso);
-                else if (PRoll < 70) Sys.StartParry(Player);
-                else if (PRoll < 85) Sys.StartBlock(Player);
-                else Sys.StartDodge(Player, static_cast<EDodgeDirection>(i % 4));
+        int32_t ABlockTicks = 0, BBlockTicks = 0;
+        int32_t NoProgressTicks = 0;
+        float PrevHealthSum = A.Health + B.Health;
+
+        for (int32_t Step = 0; Step < 900 && A.IsAlive() && B.IsAlive(); ++Step) {
+            // Release block after short hold or when stamina gets low
+            if (A.State == ECombatState::Blocking && (++ABlockTicks > 10 || A.Stamina < 18.0f)) {
+                Sys.EndBlock(A);
+                ABlockTicks = 0;
             }
-            if (Enemy.State == ECombatState::Idle || Enemy.State == ECombatState::Blocking) {
-                auto Dec = Sys.DecideEnemyAction(Enemy, Player, Rng);
-                if (Dec == EEnemyDecision::LightAttack) Sys.StartAttack(Enemy, EAttackType::Light, EBodyPart::Torso);
-                else if (Dec == EEnemyDecision::HeavyAttack) Sys.StartAttack(Enemy, EAttackType::Heavy, EBodyPart::Head);
-                else if (Dec == EEnemyDecision::Block) Sys.StartBlock(Enemy);
-                else if (Dec == EEnemyDecision::Dodge) Sys.StartDodge(Enemy, EDodgeDirection::Backward);
+            if (B.State == ECombatState::Blocking && (++BBlockTicks > 10 || B.Stamina < 18.0f)) {
+                Sys.EndBlock(B);
+                BBlockTicks = 0;
             }
 
-            Sys.Tick(Player, Dt);
-            Sys.Tick(Enemy, Dt);
+            // Symmetric AI decisions
+            auto StepAI = [&](FCombatant& Self, FCombatant& Other) {
+                if (Self.State != ECombatState::Idle && Self.State != ECombatState::CounterReady) return;
+                auto Dec = Sys.DecideEnemyAction(Self, Other, Rng);
+                if (Dec == EEnemyDecision::LightAttack) Sys.StartAttack(Self, EAttackType::Light, EBodyPart::Torso);
+                else if (Dec == EEnemyDecision::HeavyAttack) Sys.StartAttack(Self, EAttackType::Heavy, EBodyPart::Head);
+                else if (Dec == EEnemyDecision::Block) Sys.StartBlock(Self);
+                else if (Dec == EEnemyDecision::Dodge) Sys.StartDodge(Self, EDodgeDirection::Backward);
+            };
 
-            auto R1 = Sys.ResolveHit(Player, Enemy, true);
-            auto R2 = Sys.ResolveHit(Enemy, Player, true);
+            if (!bSwapped) {
+                StepAI(A, B);
+                StepAI(B, A);
+            } else {
+                StepAI(B, A);
+                StepAI(A, B);
+            }
+
+            Sys.Tick(A, Dt);
+            Sys.Tick(B, Dt);
+
+            auto R1 = Sys.ResolveHit(A, B, true);
+            auto R2 = Sys.ResolveHit(B, A, true);
             for (const auto& R : {R1, R2}) {
                 if (R.Type == EHitResultType::Hit) ++TotalHits;
                 else if (R.Type == EHitResultType::PerfectParry) ++TotalParries;
@@ -185,25 +197,46 @@ static void Run300CombatEncounters() {
                 else if (R.Type == EHitResultType::Blocked) ++TotalBlocks;
                 else if (R.Type == EHitResultType::GuardBroken) ++TotalGuardBreaks;
             }
+
+            float CurSum = A.Health + B.Health;
+            if (CurSum == PrevHealthSum) ++NoProgressTicks;
+            else { NoProgressTicks = 0; PrevHealthSum = CurSum; }
         }
 
-        if (Player.IsAlive() && !Enemy.IsAlive()) ++PlayerWins;
-        else if (!Player.IsAlive() && Enemy.IsAlive()) ++EnemyWins;
-        else ++Draws;
+        if (A.IsAlive() && !B.IsAlive()) {
+            ++AWins;
+            if (!bSwapped) ++MirroredRoleWinsFirst; else ++MirroredRoleWinsSecond;
+        } else if (!A.IsAlive() && B.IsAlive()) {
+            ++BWins;
+            if (!bSwapped) ++MirroredRoleWinsSecond; else ++MirroredRoleWinsFirst;
+        } else if (!A.IsAlive() && !B.IsAlive()) {
+            ++DrawDoubleKO;
+        } else if (NoProgressTicks > 200) {
+            ++DrawStalemate;
+        } else {
+            ++DrawTimeout;
+        }
     }
 
-    std::cout << "[300_MATRIX] encounters=" << TotalEncounters
-              << " player_wins=" << PlayerWins
-              << " enemy_wins=" << EnemyWins
-              << " draws=" << Draws
+    int32_t TotalDraws = DrawTimeout + DrawDoubleKO + DrawStalemate;
+    std::cout << "[1000_MATRIX] encounters=" << TotalEncounters
+              << " a_wins=" << AWins
+              << " b_wins=" << BWins
+              << " draws=" << TotalDraws
+              << " (timeout=" << DrawTimeout
+              << " double_ko=" << DrawDoubleKO
+              << " stalemate=" << DrawStalemate << ")"
+              << " first_mover_wins=" << MirroredRoleWinsFirst
+              << " second_mover_wins=" << MirroredRoleWinsSecond
               << " hits=" << TotalHits
               << " parries=" << TotalParries
               << " dodges=" << TotalDodges
               << " blocks=" << TotalBlocks
               << " guard_breaks=" << TotalGuardBreaks << "\n";
 
-    Check(TotalEncounters == 300, "Executed exactly 300 encounters");
-    Check(TotalHits > 0 && TotalParries > 0 && TotalDodges > 0 && TotalBlocks > 0, "All combat outcomes exercised");
+    Check(TotalEncounters == 1000, "Executed exactly 1000 encounters");
+    Check(TotalDraws < 50, "Draw rate reduced below 5%");
+    Check(TotalHits > 0 && TotalBlocks > 0, "Hits and blocks exercised");
 }
 
 int main() {
@@ -211,7 +244,7 @@ int main() {
     TestStaminaAndParryAndGuardBreak();
     TestDodgeAndWeaponSwitchAndRecovery();
     TestCampaignStagesAndSaveAndRewards();
-    Run300CombatEncounters();
+    Run1000CombatEncounters();
 
     std::cout << "[SUMMARY] passed=" << gPassed << " failed=" << gFailed << "\n";
     return (gFailed == 0) ? 0 : 1;

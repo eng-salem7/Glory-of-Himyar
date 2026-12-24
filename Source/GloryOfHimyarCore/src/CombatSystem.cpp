@@ -336,6 +336,9 @@ void FCombatSystem::Tick(FCombatant& Combatant, float DeltaSec) {
                Combatant.State == ECombatState::GuardBroken) {
         Combatant.StateTimerSec -= DeltaSec;
         if (Combatant.StateTimerSec <= 0.0f) {
+            if (Combatant.State == ECombatState::GuardBroken) {
+                Combatant.Stamina = std::max(Combatant.Stamina, 15.0f);
+            }
             Combatant.State = ECombatState::Idle;
             Combatant.StateTimerSec = 0.0f;
         }
