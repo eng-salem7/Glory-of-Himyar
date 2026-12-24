@@ -1,0 +1,34 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "Glory of Himyar (مجد حِمير) — Yemen Games Studio",
+  "Modules": [
+    {
+      "Name": "GloryOfHimyar",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "AdditionalDependencies": [
+        "Engine",
+        "CoreUObject",
+        "EnhancedInput",
+        "UMG"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "EnhancedInput",
+      "Enabled": true
+    },
+    {
+      "Name": "ModelingToolsEditorMode",
+      "Enabled": false
+    }
+  ],
+  "TargetPlatforms": [
+    "Android",
+    "Windows",
+    "Linux"
+  ]
+}
