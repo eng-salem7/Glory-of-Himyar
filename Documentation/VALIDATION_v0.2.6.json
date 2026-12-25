@@ -1,0 +1,43 @@
+{
+  "bones_count": 54,
+  "materials_count": 15,
+  "issues": [],
+  "mantle_attachment": {
+    "top_min_dist_m": 0.014
+  },
+  "sword_grip_deformed": {
+    "Idle": {
+      "palm_contact_m": 0.005,
+      "max_finger_dist_m": 0.0004,
+      "thumb_opposition_m": 0.0127,
+      "guard_index_clearance_m": 0.0367,
+      "grip_axis_alignment": 1.0
+    },
+    "Light_Attack": {
+      "palm_contact_m": 0.005,
+      "max_finger_dist_m": 0.0004,
+      "thumb_opposition_m": 0.0127,
+      "guard_index_clearance_m": 0.0367,
+      "grip_axis_alignment": 1.0
+    },
+    "Heavy_Attack": {
+      "palm_contact_m": 0.005,
+      "max_finger_dist_m": 0.0004,
+      "thumb_opposition_m": 0.0127,
+      "guard_index_clearance_m": 0.0367,
+      "grip_axis_alignment": 1.0
+    },
+    "Block": {
+      "palm_contact_m": 0.005,
+      "max_finger_dist_m": 0.0004,
+      "thumb_opposition_m": 0.0127,
+      "guard_index_clearance_m": 0.0367,
+      "grip_axis_alignment": 1.0
+    }
+  },
+  "frame_by_frame_drift": {
+    "frames_checked": 120,
+    "max_drift_m": 0.0
+  },
+  "passed": true
+}
