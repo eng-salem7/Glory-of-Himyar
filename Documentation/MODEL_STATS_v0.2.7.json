@@ -1,0 +1,194 @@
+[
+  {
+    "id": "PrinceTubba",
+    "role": "Hero \u2014 Prince Tubba (18yo Himyarite Prince)",
+    "triangles": 47752,
+    "materials": 16,
+    "bones": 54,
+    "mesh_objects": 10,
+    "retargeted_clips": 18,
+    "blend_mb": 16.26,
+    "fbx_mb": 6.62,
+    "glb_mb": 25.85,
+    "clips": [
+      {
+        "action": "A_Idle",
+        "source_bvh": "137_28.bvh",
+        "frames": 45
+      },
+      {
+        "action": "A_Walk",
+        "source_bvh": "07_01.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Run",
+        "source_bvh": "09_01.bvh",
+        "frames": 30
+      },
+      {
+        "action": "A_Jump",
+        "source_bvh": "02_04.bvh",
+        "frames": 35
+      },
+      {
+        "action": "A_Swordplay_Light",
+        "source_bvh": "02_07.bvh",
+        "frames": 41
+      },
+      {
+        "action": "A_Swordplay_Heavy",
+        "source_bvh": "02_08.bvh",
+        "frames": 43
+      },
+      {
+        "action": "A_Swordplay_Combo",
+        "source_bvh": "02_09.bvh",
+        "frames": 46
+      },
+      {
+        "action": "A_Block_Guard",
+        "source_bvh": "13_17.bvh",
+        "frames": 33
+      },
+      {
+        "action": "A_Counter_Strike",
+        "source_bvh": "141_14.bvh",
+        "frames": 36
+      },
+      {
+        "action": "A_Dodge_Side",
+        "source_bvh": "139_14.bvh",
+        "frames": 33
+      },
+      {
+        "action": "A_Crouch_Walk",
+        "source_bvh": "136_09.bvh",
+        "frames": 38
+      },
+      {
+        "action": "A_Roll",
+        "source_bvh": "128_11.bvh",
+        "frames": 38
+      },
+      {
+        "action": "A_Injured_Walk",
+        "source_bvh": "139_19.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Knockdown_Fall",
+        "source_bvh": "90_16.bvh",
+        "frames": 35
+      },
+      {
+        "action": "A_GetUp",
+        "source_bvh": "139_16.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Climb",
+        "source_bvh": "01_02.bvh",
+        "frames": 38
+      },
+      {
+        "action": "A_Sit_Stand",
+        "source_bvh": "13_01.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Talk_Gestures",
+        "source_bvh": "18_08.bvh",
+        "frames": 40
+      }
+    ]
+  },
+  {
+    "id": "HimyarGuard",
+    "role": "Soldier \u2014 Himyarite Palace Guard",
+    "triangles": 52704,
+    "materials": 17,
+    "bones": 54,
+    "mesh_objects": 11,
+    "retargeted_clips": 6,
+    "blend_mb": 11.72,
+    "fbx_mb": 3.89,
+    "glb_mb": 20.78,
+    "clips": [
+      {
+        "action": "A_Idle",
+        "source_bvh": "137_28.bvh",
+        "frames": 45
+      },
+      {
+        "action": "A_Walk",
+        "source_bvh": "07_01.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Run",
+        "source_bvh": "09_01.bvh",
+        "frames": 30
+      },
+      {
+        "action": "A_Jump",
+        "source_bvh": "02_04.bvh",
+        "frames": 35
+      },
+      {
+        "action": "A_Swordplay_Light",
+        "source_bvh": "02_07.bvh",
+        "frames": 41
+      },
+      {
+        "action": "A_Swordplay_Heavy",
+        "source_bvh": "02_08.bvh",
+        "frames": 43
+      }
+    ]
+  },
+  {
+    "id": "EnemyWarrior",
+    "role": "Enemy \u2014 Desert Raider / Warrior",
+    "triangles": 51718,
+    "materials": 17,
+    "bones": 54,
+    "mesh_objects": 11,
+    "retargeted_clips": 6,
+    "blend_mb": 13.42,
+    "fbx_mb": 3.77,
+    "glb_mb": 28.31,
+    "clips": [
+      {
+        "action": "A_Idle",
+        "source_bvh": "137_28.bvh",
+        "frames": 45
+      },
+      {
+        "action": "A_Walk",
+        "source_bvh": "07_01.bvh",
+        "frames": 40
+      },
+      {
+        "action": "A_Run",
+        "source_bvh": "09_01.bvh",
+        "frames": 30
+      },
+      {
+        "action": "A_Jump",
+        "source_bvh": "02_04.bvh",
+        "frames": 35
+      },
+      {
+        "action": "A_Swordplay_Light",
+        "source_bvh": "02_07.bvh",
+        "frames": 41
+      },
+      {
+        "action": "A_Swordplay_Heavy",
+        "source_bvh": "02_08.bvh",
+        "frames": 43
+      }
+    ]
+  }
+]
