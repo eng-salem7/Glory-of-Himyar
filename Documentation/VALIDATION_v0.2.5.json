@@ -1,0 +1,397 @@
+{
+  "blend_file": "/home/antigravity/glory-of-himyar/Assets/Characters/PrinceTubba/PrinceTubba_v025.blend",
+  "bones_count": 54,
+  "shape_keys": [
+    "Neutral",
+    "$md-$as-$ma-$ch",
+    "$md-$as-$ma-$yn",
+    "$md-$ca-$ma-$ch",
+    "$md-$ca-$ma-$yn",
+    "$md-$af-$ma-$ch",
+    "$md-$af-$ma-$yn",
+    "$md-universal-$ma-$ch-$av$mu-min$wg",
+    "$md-universal-$ma-$ch-$av$mu-$av$wg",
+    "$md-universal-$ma-$ch-max$mu-min$wg",
+    "$md-universal-$ma-$ch-max$mu-$av$wg",
+    "$md-universal-$ma-$yn-$av$mu-min$wg",
+    "$md-universal-$ma-$yn-$av$mu-$av$wg",
+    "$md-universal-$ma-$yn-max$mu-min$wg",
+    "$md-universal-$ma-$yn-max$mu-$av$wg",
+    "$md-$ma-$ch-$av$mu-$av$wg-max$hg",
+    "$md-$ma-$ch-max$mu-$av$wg-max$hg",
+    "$md-$ma-$yn-$av$mu-$av$wg-max$hg",
+    "$md-$ma-$yn-max$mu-$av$wg-max$hg",
+    "$md-$fe-$ch-$av$mu-min$wg-mincup-max$fi",
+    "$md-$fe-$ch-$av$mu-$av$wg-mincup-$av$fi",
+    "$md-$fe-$ch-$av$mu-$av$wg-mincup-max$fi",
+    "$md-$fe-$ch-max$mu-min$wg-mincup-$av$fi",
+    "$md-$fe-$ch-max$mu-min$wg-mincup-max$fi",
+    "$md-$fe-$ch-max$mu-$av$wg-mincup-$av$fi",
+    "$md-$fe-$ch-max$mu-$av$wg-mincup-max$fi",
+    "$md-$fe-$yn-$av$mu-min$wg-mincup-$av$fi",
+    "$md-$fe-$yn-$av$mu-min$wg-mincup-max$fi",
+    "$md-$fe-$yn-$av$mu-$av$wg-mincup-$av$fi",
+    "$md-$fe-$yn-$av$mu-$av$wg-mincup-max$fi",
+    "$md-$fe-$yn-max$mu-min$wg-mincup-$av$fi",
+    "$md-$fe-$yn-max$mu-min$wg-mincup-max$fi",
+    "$md-$fe-$yn-max$mu-$av$wg-mincup-$av$fi",
+    "$md-$fe-$yn-max$mu-$av$wg-mincup-max$fi",
+    "$md-$ma-$ch-$av$mu-min$wg-$id$pr",
+    "$md-$ma-$ch-$av$mu-$av$wg-$id$pr",
+    "$md-$ma-$ch-max$mu-min$wg-$id$pr",
+    "$md-$ma-$ch-max$mu-$av$wg-$id$pr",
+    "$md-$ma-$yn-$av$mu-min$wg-$id$pr",
+    "$md-$ma-$yn-$av$mu-$av$wg-$id$pr",
+    "$md-$ma-$yn-max$mu-min$wg-$id$pr",
+    "$md-$ma-$yn-max$mu-$av$wg-$id$pr",
+    "Blink Left",
+    "Blink Right",
+    "Jaw Open",
+    "Smile",
+    "Angry",
+    "Determination",
+    "Focus",
+    "Pain",
+    "Fear"
+  ],
+  "meshes": {
+    "SK_PrinceTubba_Body": {
+      "verts": 19158,
+      "polys": 18486,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.body",
+        "SK_PrinceTubba_Body.nipple",
+        "SK_PrinceTubba_Body.lips",
+        "SK_PrinceTubba_Body.fingernails",
+        "SK_PrinceTubba_Body.toenails",
+        "SK_PrinceTubba_Body.ears",
+        "SK_PrinceTubba_Body.genitals"
+      ]
+    },
+    "SK_PrinceTubba_Body.eyebrow002": {
+      "verts": 124,
+      "polys": 96,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.eyebrow002"
+      ]
+    },
+    "SK_PrinceTubba_Body.eyelashes01": {
+      "verts": 250,
+      "polys": 184,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.eyelashes01"
+      ]
+    },
+    "SK_PrinceTubba_Body.high-poly": {
+      "verts": 1064,
+      "polys": 1020,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.high-poly"
+      ]
+    },
+    "SK_PrinceTubba_Body.teeth_base": {
+      "verts": 3868,
+      "polys": 3560,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.teeth_base"
+      ]
+    },
+    "Tubba_Bracer_L": {
+      "verts": 2016,
+      "polys": 2016,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_Bracer_R": {
+      "verts": 2016,
+      "polys": 2016,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_BronzeBuckle": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_BronzeClasp_L": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_BronzeClasp_R": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_BronzeMedallion": {
+      "verts": 56,
+      "polys": 30,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_Greave_L": {
+      "verts": 2016,
+      "polys": 2016,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_Greave_R": {
+      "verts": 2016,
+      "polys": 2016,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_HairBase": {
+      "verts": 1755,
+      "polys": 1672,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "SK_PrinceTubba_Body.short02"
+      ]
+    },
+    "Tubba_HairScalpCap": {
+      "verts": 325,
+      "polys": 320,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Tubba_HairCap"
+      ]
+    },
+    "Tubba_HimyarIzar": {
+      "verts": 17472,
+      "polys": 17472,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_IzarCrimson"
+      ]
+    },
+    "Tubba_HimyarSword_Blade": {
+      "verts": 16,
+      "polys": 14,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Steel"
+      ]
+    },
+    "Tubba_HimyarSword_Grip": {
+      "verts": 40,
+      "polys": 22,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_HimyarSword_Guard": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_HimyarSword_Pommel": {
+      "verts": 482,
+      "polys": 512,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_HizamBelt": {
+      "verts": 1440,
+      "polys": 1440,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_LeatherBoots": {
+      "verts": 2222,
+      "polys": 2064,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Boots"
+      ]
+    },
+    "Tubba_LeatherCuirass": {
+      "verts": 6388,
+      "polys": 6388,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_LinenBreeches_L": {
+      "verts": 4320,
+      "polys": 4320,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Linen"
+      ]
+    },
+    "Tubba_LinenBreeches_R": {
+      "verts": 4320,
+      "polys": 4320,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Linen"
+      ]
+    },
+    "Tubba_LinenTunic": {
+      "verts": 9504,
+      "polys": 9504,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Linen"
+      ]
+    },
+    "Tubba_RoyalMantle": {
+      "verts": 1940,
+      "polys": 1938,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_IzarCrimson"
+      ]
+    },
+    "Tubba_Scabbard": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_ScabbardRing_1": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_ScabbardRing_2": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Bronze"
+      ]
+    },
+    "Tubba_ScabbardStrap_1": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_ScabbardStrap_2": {
+      "verts": 8,
+      "polys": 6,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_ShoulderStrap_L": {
+      "verts": 296,
+      "polys": 294,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_ShoulderStrap_R": {
+      "verts": 296,
+      "polys": 294,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Leather"
+      ]
+    },
+    "Tubba_TunicSleeve_L": {
+      "verts": 2688,
+      "polys": 2688,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Linen"
+      ]
+    },
+    "Tubba_TunicSleeve_R": {
+      "verts": 2688,
+      "polys": 2688,
+      "has_uv": true,
+      "unweighted_verts": 0,
+      "materials": [
+        "Mat_Himyar_Linen"
+      ]
+    }
+  },
+  "sword_hand_distance_by_frame": {
+    "Idle": 0.0315,
+    "Combat_Idle": 0.0315,
+    "Heavy_Attack": 0.0315,
+    "Block": 0.0315
+  },
+  "issues": [],
+  "passed": true
+}
