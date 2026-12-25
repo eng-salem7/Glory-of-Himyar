@@ -1,0 +1,312 @@
+{
+  "accepted_count": 17,
+  "rejected": [],
+  "glb_reimport_verified": {
+    "A_Block_Guard_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 278.22,
+      "joint_deltas_deg": {
+        "upperarm_l": 176.72,
+        "upperarm_r": 165.93,
+        "lowerarm_l": 252.42,
+        "lowerarm_r": 278.22,
+        "thigh_l": 160.07,
+        "thigh_r": 158.8,
+        "calf_l": 206.2,
+        "calf_r": 243.63,
+        "spine_01": 172.53,
+        "spine_02": 218.06,
+        "spine_03": 158.51
+      },
+      "passed": true
+    },
+    "A_Climb_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 233.24,
+      "joint_deltas_deg": {
+        "upperarm_l": 167.73,
+        "upperarm_r": 155.69,
+        "lowerarm_l": 233.24,
+        "lowerarm_r": 208.63,
+        "thigh_l": 153.51,
+        "thigh_r": 156.78,
+        "calf_l": 231.73,
+        "calf_r": 219.72,
+        "spine_01": 152.3,
+        "spine_02": 211.99,
+        "spine_03": 160.58
+      },
+      "passed": true
+    },
+    "A_Counter_Strike_SK_PrinceTubba_Rig": {
+      "frames": 53,
+      "max_joint_rot_deg": 235.51,
+      "joint_deltas_deg": {
+        "upperarm_l": 165.12,
+        "upperarm_r": 160.55,
+        "lowerarm_l": 163.43,
+        "lowerarm_r": 182.99,
+        "thigh_l": 140.63,
+        "thigh_r": 90.81,
+        "calf_l": 235.51,
+        "calf_r": 131.92,
+        "spine_01": 83.91,
+        "spine_02": 137.96,
+        "spine_03": 145.7
+      },
+      "passed": true
+    },
+    "A_Crouch_Walk_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 337.68,
+      "joint_deltas_deg": {
+        "upperarm_l": 195.92,
+        "upperarm_r": 195.9,
+        "lowerarm_l": 337.68,
+        "lowerarm_r": 315.88,
+        "thigh_l": 188.21,
+        "thigh_r": 178.6,
+        "calf_l": 158.74,
+        "calf_r": 206.4,
+        "spine_01": 178.73,
+        "spine_02": 193.06,
+        "spine_03": 162.46
+      },
+      "passed": true
+    },
+    "A_Dodge_Side_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 322.08,
+      "joint_deltas_deg": {
+        "upperarm_l": 322.08,
+        "upperarm_r": 178.21,
+        "lowerarm_l": 259.32,
+        "lowerarm_r": 307.17,
+        "thigh_l": 113.0,
+        "thigh_r": 104.36,
+        "calf_l": 165.86,
+        "calf_r": 277.67,
+        "spine_01": 111.92,
+        "spine_02": 247.57,
+        "spine_03": 118.86
+      },
+      "passed": true
+    },
+    "A_GetUp_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 303.46,
+      "joint_deltas_deg": {
+        "upperarm_l": 239.06,
+        "upperarm_r": 239.01,
+        "lowerarm_l": 303.46,
+        "lowerarm_r": 242.92,
+        "thigh_l": 147.11,
+        "thigh_r": 133.27,
+        "calf_l": 269.53,
+        "calf_r": 287.62,
+        "spine_01": 128.87,
+        "spine_02": 255.79,
+        "spine_03": 125.55
+      },
+      "passed": true
+    },
+    "A_Injured_Walk_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 357.22,
+      "joint_deltas_deg": {
+        "upperarm_l": 320.28,
+        "upperarm_r": 342.31,
+        "lowerarm_l": 355.61,
+        "lowerarm_r": 357.22,
+        "thigh_l": 40.52,
+        "thigh_r": 44.18,
+        "calf_l": 31.61,
+        "calf_r": 43.14,
+        "spine_01": 55.21,
+        "spine_02": 56.07,
+        "spine_03": 83.52
+      },
+      "passed": true
+    },
+    "A_Jump_SK_PrinceTubba_Rig": {
+      "frames": 51,
+      "max_joint_rot_deg": 323.86,
+      "joint_deltas_deg": {
+        "upperarm_l": 323.86,
+        "upperarm_r": 320.42,
+        "lowerarm_l": 136.23,
+        "lowerarm_r": 124.84,
+        "thigh_l": 51.77,
+        "thigh_r": 56.87,
+        "calf_l": 60.98,
+        "calf_r": 52.88,
+        "spine_01": 55.56,
+        "spine_02": 69.69,
+        "spine_03": 116.9
+      },
+      "passed": true
+    },
+    "A_Knockdown_Fall_SK_PrinceTubba_Rig": {
+      "frames": 45,
+      "max_joint_rot_deg": 196.53,
+      "joint_deltas_deg": {
+        "upperarm_l": 112.29,
+        "upperarm_r": 195.19,
+        "lowerarm_l": 188.01,
+        "lowerarm_r": 196.53,
+        "thigh_l": 86.04,
+        "thigh_r": 105.16,
+        "calf_l": 171.15,
+        "calf_r": 175.31,
+        "spine_01": 90.99,
+        "spine_02": 169.91,
+        "spine_03": 122.77
+      },
+      "passed": true
+    },
+    "A_Roll_SK_PrinceTubba_Rig": {
+      "frames": 56,
+      "max_joint_rot_deg": 253.79,
+      "joint_deltas_deg": {
+        "upperarm_l": 114.48,
+        "upperarm_r": 108.52,
+        "lowerarm_l": 182.43,
+        "lowerarm_r": 177.78,
+        "thigh_l": 90.92,
+        "thigh_r": 122.75,
+        "calf_l": 155.9,
+        "calf_r": 253.79,
+        "spine_01": 109.02,
+        "spine_02": 169.95,
+        "spine_03": 123.62
+      },
+      "passed": true
+    },
+    "A_Run_SK_PrinceTubba_Rig": {
+      "frames": 47,
+      "max_joint_rot_deg": 304.79,
+      "joint_deltas_deg": {
+        "upperarm_l": 129.02,
+        "upperarm_r": 108.0,
+        "lowerarm_l": 304.79,
+        "lowerarm_r": 303.52,
+        "thigh_l": 47.22,
+        "thigh_r": 46.1,
+        "calf_l": 106.33,
+        "calf_r": 98.02,
+        "spine_01": 19.18,
+        "spine_02": 20.7,
+        "spine_03": 27.74
+      },
+      "passed": true
+    },
+    "A_Sit_Stand_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 299.43,
+      "joint_deltas_deg": {
+        "upperarm_l": 254.75,
+        "upperarm_r": 255.52,
+        "lowerarm_l": 299.43,
+        "lowerarm_r": 290.77,
+        "thigh_l": 54.25,
+        "thigh_r": 68.08,
+        "calf_l": 90.22,
+        "calf_r": 127.8,
+        "spine_01": 54.18,
+        "spine_02": 102.99,
+        "spine_03": 153.72
+      },
+      "passed": true
+    },
+    "A_Swordplay_Combo_SK_PrinceTubba_Rig": {
+      "frames": 61,
+      "max_joint_rot_deg": 276.35,
+      "joint_deltas_deg": {
+        "upperarm_l": 146.29,
+        "upperarm_r": 249.01,
+        "lowerarm_l": 249.06,
+        "lowerarm_r": 276.35,
+        "thigh_l": 142.21,
+        "thigh_r": 152.87,
+        "calf_l": 217.96,
+        "calf_r": 212.99,
+        "spine_01": 151.66,
+        "spine_02": 225.74,
+        "spine_03": 135.85
+      },
+      "passed": true
+    },
+    "A_Swordplay_Heavy_SK_PrinceTubba_Rig": {
+      "frames": 61,
+      "max_joint_rot_deg": 341.06,
+      "joint_deltas_deg": {
+        "upperarm_l": 221.25,
+        "upperarm_r": 227.38,
+        "lowerarm_l": 341.06,
+        "lowerarm_r": 310.95,
+        "thigh_l": 57.02,
+        "thigh_r": 40.72,
+        "calf_l": 60.15,
+        "calf_r": 59.61,
+        "spine_01": 29.42,
+        "spine_02": 54.23,
+        "spine_03": 75.05
+      },
+      "passed": true
+    },
+    "A_Swordplay_Light_SK_PrinceTubba_Rig": {
+      "frames": 61,
+      "max_joint_rot_deg": 338.58,
+      "joint_deltas_deg": {
+        "upperarm_l": 96.0,
+        "upperarm_r": 89.19,
+        "lowerarm_l": 311.45,
+        "lowerarm_r": 338.58,
+        "thigh_l": 55.77,
+        "thigh_r": 55.6,
+        "calf_l": 83.2,
+        "calf_r": 100.5,
+        "spine_01": 67.94,
+        "spine_02": 113.11,
+        "spine_03": 170.37
+      },
+      "passed": true
+    },
+    "A_Talk_Gestures_SK_PrinceTubba_Rig": {
+      "frames": 49,
+      "max_joint_rot_deg": 326.34,
+      "joint_deltas_deg": {
+        "upperarm_l": 72.46,
+        "upperarm_r": 58.8,
+        "lowerarm_l": 326.34,
+        "lowerarm_r": 315.78,
+        "thigh_l": 66.84,
+        "thigh_r": 64.24,
+        "calf_l": 119.14,
+        "calf_r": 123.23,
+        "spine_01": 62.77,
+        "spine_02": 125.95,
+        "spine_03": 171.31
+      },
+      "passed": true
+    },
+    "A_Walk_SK_PrinceTubba_Rig": {
+      "frames": 48,
+      "max_joint_rot_deg": 111.53,
+      "joint_deltas_deg": {
+        "upperarm_l": 97.09,
+        "upperarm_r": 96.98,
+        "lowerarm_l": 111.53,
+        "lowerarm_r": 93.08,
+        "thigh_l": 43.25,
+        "thigh_r": 43.66,
+        "calf_l": 63.2,
+        "calf_r": 64.76,
+        "spine_01": 11.72,
+        "spine_02": 13.39,
+        "spine_03": 12.86
+      },
+      "passed": true
+    }
+  }
+}
