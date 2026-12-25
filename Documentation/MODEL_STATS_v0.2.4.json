@@ -1,0 +1,12 @@
+{
+  "lod0_triangles": 134972,
+  "lod0_vertices": 68880,
+  "lod1_glb_mb": 31.28,
+  "lod2_glb_mb": 31.28,
+  "materials": 20,
+  "bones": 54,
+  "mesh_objects": 23,
+  "blend_mb": 24.34,
+  "fbx_mb": 4.49,
+  "glb_lod0_mb": 31.28
+}
