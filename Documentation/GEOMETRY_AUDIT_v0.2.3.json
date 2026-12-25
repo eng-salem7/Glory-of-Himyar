@@ -1,0 +1,153 @@
+{
+  "blend_file": "/home/antigravity/glory-of-himyar/Assets/Characters/PrinceTubba/PrinceTubba_v023.blend",
+  "bones_count": 54,
+  "meshes": [
+    {
+      "name": "SK_PrinceTubba_Body",
+      "vertices": 19158,
+      "faces": 18486,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "SK_PrinceTubba_Body.eyebrow002",
+      "vertices": 124,
+      "faces": 96,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "SK_PrinceTubba_Body.eyelashes01",
+      "vertices": 250,
+      "faces": 184,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "SK_PrinceTubba_Body.high-poly",
+      "vertices": 1064,
+      "faces": 1020,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "SK_PrinceTubba_Body.teeth_base",
+      "vertices": 3868,
+      "faces": 3560,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_BronzeBuckle",
+      "vertices": 8,
+      "faces": 6,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_BronzeMedallion",
+      "vertices": 48,
+      "faces": 26,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HairBase",
+      "vertices": 1755,
+      "faces": 1672,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HairScalpCap",
+      "vertices": 325,
+      "faces": 320,
+      "has_uv": true,
+      "zero_area_faces": 8,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HimyarSword_Blade",
+      "vertices": 16,
+      "faces": 14,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HimyarSword_Grip",
+      "vertices": 40,
+      "faces": 22,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HimyarSword_Guard",
+      "vertices": 8,
+      "faces": 6,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HimyarSword_Pommel",
+      "vertices": 482,
+      "faces": 512,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_HizamBelt",
+      "vertices": 1440,
+      "faces": 1440,
+      "has_uv": true,
+      "zero_area_faces": 8,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_LeatherBoots",
+      "vertices": 2222,
+      "faces": 2064,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_LeatherCuirass",
+      "vertices": 6480,
+      "faces": 6480,
+      "has_uv": true,
+      "zero_area_faces": 31,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_Scabbard",
+      "vertices": 8,
+      "faces": 6,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    },
+    {
+      "name": "Tubba_TunicAndTrousers",
+      "vertices": 8426,
+      "faces": 8336,
+      "has_uv": true,
+      "zero_area_faces": 0,
+      "unweighted_vertices": 0
+    }
+  ],
+  "sword_hand_distance_idle": 0.0749,
+  "sword_hand_distance_combat": null,
+  "total_issues": 0
+}
